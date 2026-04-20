@@ -640,6 +640,8 @@
             ClientSize = new Size(778, 510);
             Controls.Add(tabControl);
             Margin = new Padding(2, 3, 2, 3);
+            MaximumSize = new Size(794, 549);
+            MinimumSize = new Size(794, 549);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "TCP服务器测试工具";

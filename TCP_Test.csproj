@@ -9,10 +9,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\KupaKuper_TcpIp\KupaKuper_TcpIp.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="KupaKuper_TcpIp" Version="1.0.0" />
   </ItemGroup>
 
